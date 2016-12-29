@@ -1,1 +1,12 @@
 # Changelog
+
+## Version 3 (29 DEC 16)
+* fix debug settings
+* Ignore errors when debug cannot be activated
+* Include Files.exists check in privileged code, log errors, fix https://github.com/floragunncom/search-guard-auth-http-kerberos/issues/1
+
+## Version 2 (22 SEP 16)
+* fixed incomplete gss token handling
+
+## Version 1 (20 JUN 16)
+* First release
