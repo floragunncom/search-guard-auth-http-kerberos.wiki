@@ -6,6 +6,7 @@
 * Include Files.exists check in privileged code, log errors, fix https://github.com/floragunncom/search-guard-auth-http-kerberos/issues/1
 
 ## Version 2 (22 SEP 16)
+* ES 5 support
 * fixed incomplete gss token handling
 
 ## Version 1 (20 JUN 16)
