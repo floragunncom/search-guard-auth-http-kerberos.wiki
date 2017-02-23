@@ -1,5 +1,8 @@
 # Changelog
 
+## Version 4 (23 FEB 17)
+* Merge pull request [return WWW-Authenticate also in response body for Kibana #3](https://github.com/floragunncom/search-guard-auth-http-kerberos/pull/3)
+
 ## Version 3 (29 DEC 16)
 * fix debug settings
 * Ignore errors when debug cannot be activated
